@@ -1,5 +1,5 @@
 # ================================
-# Project: Timeless Code Space and experimenting with code
+# Project: Timeless Code Space and experimenting with 
 
 # Description:
 # A powerful space for crafting and refining code.
